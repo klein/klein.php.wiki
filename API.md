@@ -5,7 +5,7 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         cookie($key)                        //Gets a cookie from the request
         session($key)                       //Gets a session variable
         param($key, $default = null)        //Gets a request parameter (get, post, named)
-        params()                            //Return all parameters
+        params()                            //Return all request parameters
         params($mask = null)                //Return all parameters that match the mask array - extract() friendly
         validate($param, $err_msg = null)   //Starts a validator chain
         method()                            //Gets the request method
