@@ -1,17 +1,17 @@
 Create a route with `respond($method, $route, $callback)` or `respond($route, $callback)` where callback is `function ($request, $response)`
 
+
     $request->
         header($key)                        //Gets a request header
         cookie($key)                        //Gets a cookie from the request
         session($key)                       //Gets a session variable
         param($key, $default = null)        //Gets a request parameter (get, post, named)
-        params()                            //Return all request parameters
+        params()                            //Return all parameters
         params($mask = null)                //Return all parameters that match the mask array - extract() friendly
         validate($param, $err_msg = null)   //Starts a validator chain
         method()                            //Gets the request method
         method($method)                     //Checks if the request method is $method, i.e. method('post') => true
-        secure()                            //https?
-        secure(true)                        //Redirect non-secure requests to the secure version
+        isSecure($required = false)         //https? Redirect if $required is true and the request is not secure
         id()                                //Gets a unique ID for the request
         ip()                                //Get the request IP
         userAgent()                         //Get the request user agent
@@ -38,6 +38,8 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         getFlashes($type = 'error')                     //Retrieves and clears all flashes of $type
         flush()                                         //Flush all open output buffers
         discard()                                       //Discard all open output buffers
+        outputBuffer($discard = false)                  //Return the contents of the output buffer as a string
+        dump($obj)                                      //Dump an object
         <callback>($arg1, ...)                          //Calls a user-defined helper
         <property>                                      //Gets a user-defined property
 
