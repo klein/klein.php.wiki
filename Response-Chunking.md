@@ -18,4 +18,4 @@ To render a view and automatically flush the output buffer as a chunk, set the t
 $response->render('mytemplate.phtml', null, true);
 ```
 
-*Note: calling `$response->chunk()` for the first time sets the appropriate header (`Transfer-Encoding: chunked`).
+*Note: calling `$response->chunk()` for the first time sets the appropriate header (`Transfer-Encoding: chunked`).*
