@@ -1,20 +1,20 @@
-Firstly, read [this article](http://weblog.rubyonrails.org/2011/4/18/why-http-streaming) to understand how response chunking works and how it might benefit your app.
+Read [this article](http://weblog.rubyonrails.org/2011/4/18/why-http-streaming) to understand how response chunking works and how it might benefit your app.
 
 To send a string as a chunk
 
-```PHP
+```php
 $response->chunk($str);
 ```
 
 To flush the contents of the output buffer as a response chunk
 
-```PHP
+```php
 $response->chunk();
 ```
 
 To render a view and automatically flush the output buffer as a chunk, set the third parameter to `true`
 
-```PHP
+```php
 $response->render('mytemplate.phtml', null, true);
 ```
 
