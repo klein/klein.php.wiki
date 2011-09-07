@@ -12,10 +12,10 @@ To flush the contents of the output buffer as a response chunk
 $response->chunk();
 ```
 
-To render a view and automatically flush the output buffer as a chunk, set the third parameter to `true`
+After calling `chunk()`, views will be chunked too
 
 ```php
-$response->render('mytemplate.phtml', null, true);
+$response->render('mytemplate.phtml');
 ```
 
 *Note: calling `$response->chunk()` for the first time sets the appropriate header (`Transfer-Encoding: chunked`).*
