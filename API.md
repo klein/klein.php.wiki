@@ -16,13 +16,16 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         ip()                                //Get the request IP
         userAgent()                         //Get the request user agent
         uri()                               //Get the request URI
+        <property>                          //Gets a request parameter
 
     $response->
         header($key, $value = null)                     //Sets a response header
         cookie($key, $value = null, $expiry = null)     //Sets a cookie
         cookie($key, null)                              //Removes a cookie
-        flash($msg, $type = 'error')                    //Sets a flash message
-        send($object, $type = 'json', $filename = null) //$type can be 'csv', 'json', or 'file'
+        flash($msg, $type = 'error', $params = array()  //Sets a flash message
+        file($file, $filename = null)                   //Send a file
+        json($object, $callback = null)                 //Send an object as JSON(p)
+        csv($object, $filename = 'output.csv', ...)     //Send an object as CSV
         code($code)                                     //Sends an HTTP response code
         redirect($url, $code = 302)                     //Redirect to the specified URL
         refresh()                                       //Redirect to the current URL
@@ -35,11 +38,12 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         query($key, $value = null)                      //Modify the current query string
         query($arr)
         param($param, $default = null)                  //Gets an escaped request parameter
-        getFlashes($type = 'error')                     //Retrieves and clears all flashes of $type
+        flashes($type = 'error')                        //Retrieves and clears all flashes of $type
         flush()                                         //Flush all open output buffers
         discard()                                       //Discard all open output buffers
         outputBuffer($discard = false)                  //Return the contents of the output buffer as a string
         dump($obj)                                      //Dump an object
+        chunk($str = null)                              //Enable response chunking (see the wiki)
         <callback>($arg1, ...)                          //Calls a user-defined helper
         <property>                                      //Gets a user-defined property
 
