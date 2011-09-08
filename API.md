@@ -25,12 +25,13 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         flash($msg, $type = 'error', $params = array()  //Sets a flash message
         file($file, $filename = null)                   //Send a file
         json($object, $callback = null)                 //Send an object as JSON(p)
-        csv($object, $filename = 'output.csv', ...)     //Send an object as CSV
         code($code)                                     //Sends an HTTP response code
         redirect($url, $code = 302)                     //Redirect to the specified URL
         refresh()                                       //Redirect to the current URL
         back()                                          //Redirect to the referer
         render($view, $data = array())                  //Renders a view or partial
+        layout($layout)                                 //Sets the view layout
+        yield()                                         //Call inside the layout to render the view content
         onError($callback)                              //$callback takes ($response, $msg, $err_type = null)
         set($key, $value = null)                        //Set a view property or helper
         set($arr)
