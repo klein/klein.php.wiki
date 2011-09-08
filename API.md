@@ -22,9 +22,10 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         header($key, $value = null)                     //Sets a response header
         cookie($key, $value = null, $expiry = null)     //Sets a cookie
         cookie($key, null)                              //Removes a cookie
-        flash($msg, $type = 'error', $params = array()  //Sets a flash message
+        flash($msg, $type = 'info', $params = array()   //Sets a flash message
         file($file, $filename = null)                   //Send a file
         json($object, $callback = null)                 //Send an object as JSON(p)
+        markdown($str, $args, ...)                      //Return a string formatted with markdown
         code($code)                                     //Sends an HTTP response code
         redirect($url, $code = 302)                     //Redirect to the specified URL
         refresh()                                       //Redirect to the current URL
@@ -39,7 +40,7 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         query($key, $value = null)                      //Modify the current query string
         query($arr)
         param($param, $default = null)                  //Gets an escaped request parameter
-        flashes($type = 'error')                        //Retrieves and clears all flashes of $type
+        flashes($type = null)                           //Retrieves and clears all flashes of $type (or all flash messages)
         flush()                                         //Flush all open output buffers
         discard()                                       //Discard all open output buffers
         outputBuffer($discard = false)                  //Return the contents of the output buffer as a string
