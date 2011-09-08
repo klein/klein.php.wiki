@@ -29,7 +29,7 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         redirect($url, $code = 302)                     //Redirect to the specified URL
         refresh()                                       //Redirect to the current URL
         back()                                          //Redirect to the referer
-        render($view, $data = array())                  //Renders a view or partial
+        render($view, $data = array())                  //Renders a view or partial (NOTE: in the scope of $response)
         layout($layout)                                 //Sets the view layout
         yield()                                         //Call inside the layout to render the view content
         onError($callback)                              //$callback takes ($response, $msg, $err_type = null)
