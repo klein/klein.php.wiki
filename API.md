@@ -43,7 +43,7 @@ Create a route with `respond($method, $route, $callback)` or `respond($route, $c
         flashes($type = null)                           //Retrieves and clears all flashes of $type (or all flash messages)
         flush()                                         //Flush all open output buffers
         discard()                                       //Discard all open output buffers
-        outputBuffer($discard = false)                  //Return the contents of the output buffer as a string
+        buffer()                                        //Return the contents of the output buffer as a string
         dump($obj)                                      //Dump an object
         chunk($str = null)                              //Enable response chunking (see the wiki)
         <callback>($arg1, ...)                          //Calls a user-defined helper
