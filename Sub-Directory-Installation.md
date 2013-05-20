@@ -6,7 +6,7 @@ Klein.php has no configuration, so to deploy this url rewrite in a subdirectory 
 define('APP_PATH', '/myapp');
 
 $klein = new \Klein\Klein();
-$request = \Klein\Request:: createFromGlobals();
+$request = \Klein\Request::createFromGlobals();
 
 // Grab the server-passed "REQUEST_URI"
 $uri = $request->server()->get('REQUEST_URI');
