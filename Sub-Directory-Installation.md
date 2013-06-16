@@ -17,6 +17,23 @@ $request->server()->set('REQUEST_URI', substr($uri, strlen(APP_PATH)));
 // Pass our request to our dispatch method
 $klein->dispatch($request);
 ```
+This might also work for you (doesn't need a custom request object):
+
+```php
+<?php
+
+$base  = dirname($_SERVER['PHP_SELF']);
+
+// Update request when we have a subdirectory    
+if($base || ltrim($base, '/')){ 
+
+    $_SERVER['REQUEST_URI'] = substr($_SERVER['REQUEST_URI'], strlen($base));
+}
+
+// Dispatch as always
+$klein = new \Klein\Klein();
+$klein->dispatch();
+```
 
 References:
 - [https://github.com/chriso/klein.php/issues/5](https://github.com/chriso/klein.php/issues/5)
