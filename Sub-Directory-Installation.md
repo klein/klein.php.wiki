@@ -25,7 +25,7 @@ This might also work for you (doesn't need a custom request object):
 $base  = dirname($_SERVER['PHP_SELF']);
 
 // Update request when we have a subdirectory    
-if($base || ltrim($base, '/')){ 
+if(ltrim($base, '/')){ 
 
     $_SERVER['REQUEST_URI'] = substr($_SERVER['REQUEST_URI'], strlen($base));
 }
