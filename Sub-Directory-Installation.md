@@ -1,9 +1,53 @@
+Klein.php is possible to be deployed in many types of environments that at least meet the PHP 5.3 version minimum requirement. Deploying Klein through a "sub-directory" and allowing Klein to still route in a relative path sense requires some configuration. Here's how.
+
+All examples are based off of the following example paths:
+
+* **Web Root**: "/srv/www/"
+* **Klein installed**: "/srv/www/my-site/app/"
+
+## Contents
+
+* [In Server Configuration](#in-server-configuration)
+* [In Code](#in-code)
+
+## In Server Configuration
+
+### Apache (.htaccess)
+
+For Apache, you'll need the rewrite module to change the **`RewriteBase`**. So if you're web application is served from a path relative to your webroot, you'll have change your **`RewriteBase`** to match the relative path from the web root. For example:
+
+.htaccess file (or similar rules could be put in the Apache virtual-host config)
+```
+<IfModule mod_rewrite.c>
+    Options -MultiViews
+
+    RewriteEngine On
+    RewriteBase /my-site/app/
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
+```
+
+### Nginx
+
+For nginx, you'll have to modify your configuration to simply point to the sub-directory path, like so:
+
+```nginx
+server {
+    location / {
+        try_files $uri $uri/ /my-site/app/index.php?$args;
+    }
+}
+```
+
+## In Code
+
 Klein.php has no configuration, so to deploy this url rewrite in a subdirectory you must invoke dispatch with a **custom "Request" object** as shown below:
 
 ```php
 <?php
 
-define('APP_PATH', '/myapp');
+define('APP_PATH', '/my-site/app/');
 
 $klein = new \Klein\Klein();
 $request = \Klein\Request::createFromGlobals();
