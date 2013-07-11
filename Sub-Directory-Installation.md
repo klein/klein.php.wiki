@@ -5,11 +5,6 @@ All examples are based off of the following example paths:
 * **Web Root**: "/srv/www/"
 * **Klein installed**: "/srv/www/my-site/app/"
 
-## Contents
-
-* [In Server Configuration](#in-server-configuration)
-* [In Code](#in-code)
-
 ## In Server Configuration
 
 ### Apache (.htaccess)
