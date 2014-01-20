@@ -9,7 +9,7 @@ All examples are based off of the following example paths:
 
 ### Apache (.htaccess)
 
-For Apache, you'll need the rewrite module to change the **`RewriteBase`**. So if you're web application is served from a path relative to your webroot, you'll have change your **`RewriteBase`** to match the relative path from the web root. For example:
+For Apache, you'll need the rewrite module to change the `RewriteBase`. So if you're web application is served from a path relative to your webroot, you'll have change your `RewriteBase` to match the relative path from the web root. For example:
 
 .htaccess file (or similar rules could be put in the Apache virtual-host config)
 ```
