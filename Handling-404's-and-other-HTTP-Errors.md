@@ -10,10 +10,6 @@ Following are a couple examples:
 
 ```php
 <?php
-$klein->onHttpError(function($request) {
-    switch
-});
-
 // Using exact code behaviors via switch/case
 $klein->onHttpError(function ($code, $router) {
     switch ($code) {
