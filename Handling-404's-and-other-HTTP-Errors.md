@@ -2,9 +2,9 @@ To handle 404 errors, or any HTTP error, you can add a special handler alongside
 
 * int `$code` The HTTP error code
 * Klein `$router` The router instance
-* RouteCollection $matched The collection of routes that were matched in dispatch
-* array $methods_matched The HTTP methods that were matched in dispatch
-* HttpExceptionInterface $http_exception The exception that occurred
+* RouteCollection `$matched` The collection of routes that were matched in dispatch
+* array `$methods_matched` The HTTP methods that were matched in dispatch
+* HttpExceptionInterface `$http_exception` The exception that occurred
 
 Following are a couple examples:
 
