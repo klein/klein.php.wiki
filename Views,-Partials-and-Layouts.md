@@ -48,9 +48,12 @@ $klein->respond(function ($request, $response, $service) {
     $service->layout('layouts/default.php');
 });
 
-// Home page
+// Home page view
 $klein->respond('/', function ($request, $response, $service) {
+    // add some data to the view.
     $service->pageTitle = 'Home page';
+
+    // This is the function that renders the view inside the layout.
     $service->render('views/home.php');
 });
 
