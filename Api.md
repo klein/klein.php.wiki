@@ -1,5 +1,9 @@
 Create a route with `respond($method, $route, $callback)` or `respond($route, $callback)` where callback is `function ($request, $response)`
 
+Below is a list of the public methods in the common classes you will most likely use. 
+
+For a more formal source of class/method documentation, please see the [PHPdoc generated documentation](https://klein.github.io/klein.php/docs/).
+
 ## $request methods:
 
 |Method|Description|
