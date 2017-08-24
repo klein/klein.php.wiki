@@ -22,7 +22,7 @@ For a more formal source of class/method documentation, please see the [PHPdoc g
         ip()                                |Get the request IP
         userAgent()                         |Get the request user agent
         uri()                               |Get the request URI
-        &lt;property>                          |Gets a request parameter
+        <property>                          |Gets a request parameter
 
 
 ## $response methods:
@@ -54,8 +54,8 @@ For a more formal source of class/method documentation, please see the [PHPdoc g
         buffer()                                        |Return the contents of the output buffer as a string
         dump($obj)                                      |Dump an object
         chunk($str = null)                              |Enable response chunking (see the wiki)
-        &lt;callback>($arg1, ...)                          |Calls a user-defined helper
-        &lt;property>                                      |Gets a user-defined property
+        <callback>($arg1, ...)                          |Calls a user-defined helper
+        <property>                                      |Gets a user-defined property
 
 ## $validator methods
 
@@ -74,6 +74,6 @@ For a more formal source of class/method documentation, please see the [PHPdoc g
         contains($needle)                   |Checks if the string contains $needle
         isChars($chars)                     |Validates against a character list
         isRegex($pattern, $modifiers = '') <br>notRegex($pattern, $modifiers ='') |Validates against a regular expression        
-        is&lt;Validator>()                     |Validate against a custom validator
-        not&lt;Validator>()                    |The validator can't match
-        &lt;Validator>()                       |Alias for is<Validator>()
+        is<Validator>()                     |Validate against a custom validator
+        not<Validator>()                    |The validator can't match
+        <Validator>()                       |Alias for is<Validator>()
