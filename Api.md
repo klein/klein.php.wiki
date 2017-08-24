@@ -42,7 +42,7 @@ For a more formal source of class/method documentation, please see the [PHPdoc g
         back()                                          |Redirect to the referer
         render($view, $data = array())                  |Renders a view or partial (NOTE: in the scope of $response)
         layout($layout)                                 |Sets the view layout
-        yield()                                         |Call inside the layout to render the view content
+        yieldView()                                         |Call inside the layout to render the view content
         onError($callback)                              |$callback takes ($response, $msg, $err_type = null)
         set($key, $value = null)<br>        set($arr)                        |Set a view property or helper
         escape($str)                                    |Escapes a string
