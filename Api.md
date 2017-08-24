@@ -42,11 +42,13 @@ For a more formal source of class/method documentation, please see the [PHPdoc g
         back()                                          |Redirect to the referer
         render($view, $data = array())                  |Renders a view or partial (NOTE: in the scope of $response)
         layout($layout)                                 |Sets the view layout
-        yieldView()                                         |Call inside the layout to render the view content
+        yieldView()                                     |Call inside the layout to render the view content
         onError($callback)                              |$callback takes ($response, $msg, $err_type = null)
-        set($key, $value = null)<br>        set($arr)                        |Set a view property or helper
+        set($key, $value = null)
+        set($arr)                                       |Set a view property or helper
         escape($str)                                    |Escapes a string
-        query($key, $value = null)<br> query($arr) |Modify the current query string
+        query($key, $value = null)
+        query($arr)                                     |Modify the current query string
         param($param, $default = null)                  |Gets an escaped request parameter
         flashes($type = null)                           |Retrieves and clears all flashes of $type (or all flash messages)
         flush()                                         |Flush all open output buffers
@@ -73,7 +75,8 @@ For a more formal source of class/method documentation, please see the [PHPdoc g
         isAlnum()                           |Checks for alphanumeric characters
         contains($needle)                   |Checks if the string contains $needle
         isChars($chars)                     |Validates against a character list
-        isRegex($pattern, $modifiers = '') <br>notRegex($pattern, $modifiers ='') |Validates against a regular expression        
+        isRegex($pattern, $modifiers = '')
+        notRegex($pattern, $modifiers ='')  |Validates against a regular expression        
         is<Validator>()                     |Validate against a custom validator
         not<Validator>()                    |The validator can't match
         <Validator>()                       |Alias for is<Validator>()
